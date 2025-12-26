@@ -1,0 +1,11 @@
+
+#should install
+pip install langchain_community langchain_chroma langchain_openai pandas streamlit fastapi langgraph sentence-transformers pymysql cryptography python-multipart docx2txt
+
+
+#run server
+uvicorn main:app --reload
+
+
+#run interface
+streamlit run .\streamlit_app.py

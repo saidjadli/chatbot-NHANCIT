@@ -1,0 +1,90 @@
+INFO:root:Session ID: None, User Query: hi, Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 840d26f5-7977-4340-9781-8265e25a5de8, AI Response: Hi there! How can I help you today?
+
+INFO:root:Session ID: 840d26f5-7977-4340-9781-8265e25a5de8, User Query: salut, Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 840d26f5-7977-4340-9781-8265e25a5de8, AI Response: Salut! Comment puis-je vous aider aujourd'hui?
+
+INFO:root:Session ID: 840d26f5-7977-4340-9781-8265e25a5de8, User Query: When was GreenGrow Innovations founded ?, Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 840d26f5-7977-4340-9781-8265e25a5de8, AI Response: I am sorry, I don't have access to that information.
+INFO:root:Session ID: 840d26f5-7977-4340-9781-8265e25a5de8, User Query: When was GreenGrow Innovations founded ?, Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 840d26f5-7977-4340-9781-8265e25a5de8, AI Response: GreenGrow Innovations was founded in 2010.
+
+INFO:root:Session ID: 840d26f5-7977-4340-9781-8265e25a5de8, User Query: Where it is headquartered ?, Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 840d26f5-7977-4340-9781-8265e25a5de8, AI Response: Based on the context, GreenGrow Innovations started in a small garage in Portland, Oregon. While they have since expanded to include offices in California and Iowa, the original location suggests that Portland, Oregon, might be considered its headquarters, or at least where it originated.
+
+INFO:root:Session ID: 840d26f5-7977-4340-9781-8265e25a5de8, User Query: thank you , Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 840d26f5-7977-4340-9781-8265e25a5de8, AI Response: You're welcome! Is there anything else I can help you with?
+
+INFO:root:Session ID: None, User Query: hello, Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: effd9a37-884f-4bf7-ab62-42227617e14d, AI Response: Hello! How can I help you today?
+
+INFO:root:Session ID: None, User Query: salut, Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 19cf3c1e-6ebc-417e-b3ce-aeeaef4f4fad, AI Response: Salut ! Comment puis-je vous aider aujourd'hui ?
+
+INFO:root:Session ID: 19cf3c1e-6ebc-417e-b3ce-aeeaef4f4fad, User Query: donnez moi le profil de said jadli, Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 19cf3c1e-6ebc-417e-b3ce-aeeaef4f4fad, AI Response: Jadli Said est un étudiant ingénieur en Big Data, Data Science et Intelligence Artificielle. Il possède de solides compétences en traitement de données massives, Machine Learning, Deep Learning et analyse avancée. Passionné, curieux et rigoureux, il est à la recherche d’un stage pour contribuer à des projets innovants en IA et science des données, et transformer les données en valeur ajoutée. Vous pouvez le contacter par email à jadli.said00@gmail.com ou par téléphone au +212 613 989 853. Son profil est également disponible sur github/said-jadli et linkedin.com/in/said-jadli.
+
+INFO:root:Session ID: 19cf3c1e-6ebc-417e-b3ce-aeeaef4f4fad, User Query: quel est son ecole , Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 19cf3c1e-6ebc-417e-b3ce-aeeaef4f4fad, AI Response: Le document ne mentionne pas spécifiquement son école, mais indique qu'il est un "étudiant ingénieur en Big Data, Data Science et Intelligence Artificielle". Cela suggère qu'il est inscrit dans une école d'ingénieurs ou une université offrant une formation dans ces domaines.
+
+INFO:root:Session ID: 19cf3c1e-6ebc-417e-b3ce-aeeaef4f4fad, User Query: et pour son education , Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 19cf3c1e-6ebc-417e-b3ce-aeeaef4f4fad, AI Response: D'après le contexte, Said Jadli est un étudiant ingénieur en Big Data, Data Science et Intelligence Artificielle. On peut donc déduire qu'il poursuit des études supérieures dans ce domaine. Le document ne donne pas plus de détails sur son parcours éducatif précis (comme le nom de l'école, les diplômes obtenus, etc.).
+
+INFO:root:Session ID: 19cf3c1e-6ebc-417e-b3ce-aeeaef4f4fad, User Query: donnez moi ses activite scolaire , Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 19cf3c1e-6ebc-417e-b3ce-aeeaef4f4fad, AI Response: Le document ne détaille pas les activités scolaires spécifiques de Said Jadli. Cependant, en tant qu'étudiant ingénieur en Big Data, Data Science et Intelligence Artificielle, on peut supposer qu'il participe à des activités typiques telles que :
+
+*   **Cours et travaux pratiques** en lien avec les domaines du Big Data, de la Data Science, du Machine Learning, du Deep Learning, etc.
+*   **Projets de groupe** pour mettre en application les connaissances acquises.
+*   **Stages** (il est d'ailleurs à la recherche d'un stage).
+*   Éventuellement, des **participations à des compétitions** ou des **conférences** dans son domaine d'études.
+
+Malheureusement, je n'ai pas d'informations plus précises à ce sujet.
+
+INFO:root:Session ID: None, User Query: donnez moi les activite scolaire de jadli said, Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 38a87f55-a444-4b36-a739-35fff5155cd1, AI Response: Le contexte fourni décrit l'expérience professionnelle et les compétences de Jadli Said, ainsi que des projets personnels. Il ne contient aucune information sur ses activités scolaires.
+
+INFO:root:Session ID: 38a87f55-a444-4b36-a739-35fff5155cd1, User Query: non non je veux dire ses activite parascolaire , Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 38a87f55-a444-4b36-a739-35fff5155cd1, AI Response: Les informations fournies ne mentionnent pas les activités parascolaires de Jadli Said. Le contexte se concentre sur ses compétences, son expérience professionnelle et ses projets techniques.
+
+INFO:root:Session ID: None, User Query: salut, Model: google/gemini-2.0-flash-exp:free
+INFO:root:Session ID: None, User Query: salut, Model: google/gemini-2.0-flash-exp:free
+INFO:root:Session ID: None, User Query: salut, Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: cf2ba288-ac84-4fb7-8869-bbd1788501a8, AI Response: Salut! Comment puis-je vous aider aujourd'hui?
+
+INFO:root:Session ID: cf2ba288-ac84-4fb7-8869-bbd1788501a8, User Query: cv, Model: google/gemini-2.0-flash-exp:free
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: cf2ba288-ac84-4fb7-8869-bbd1788501a8, AI Response: Pour vous aider avec votre CV, j'ai besoin de plus d'informations.  Que voulez-vous savoir ou faire concernant votre CV ? Par exemple:
+
+*   **Avez-vous besoin d'aide pour la rédaction ?**  Si oui, dans quel domaine (expérience professionnelle, compétences, etc.) ?  Quel est votre domaine d'activité ?
+*   **Souhaitez-vous que je le relise pour corriger les fautes d'orthographe ou de grammaire ?**
+*   **Cherchez-vous des exemples de CV ou des modèles ?**
+*   **Avez-vous des questions spécifiques sur la mise en page, le format, ou le contenu ?**
+
+Plus vous me donnez de détails, mieux je pourrai vous aider.
+

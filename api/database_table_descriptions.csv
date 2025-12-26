@@ -1,0 +1,13 @@
+Table,Description
+categories,"Contient la liste des catégories de comportements ou compétences évaluées, avec un identifiant unique et un nom. Sert à regrouper les questions par thématique."
+questions,"Enregistre les questions d'évaluation, incluant un identifiant unique, le texte de la question et la catégorie associée. Reliée à la table categories via category_id pour organiser les questions par thème."
+ratings,"Stocke les réponses données par les participants aux questions, avec un identifiant unique, l'identifiant du répondant, l'identifiant de la question et la note attribuée. Reliée à la table questions pour analyser les résultats."
+respondent,"Contient les informations sur les répondants, incluant un identifiant unique, le genre, la participation à la gestion, l'âge, le département, le secteur, la phase et la maturité organisationnelle. Sert à profiler les participants et analyser leurs réponses en fonction de leurs caractéristiques."
+analyse,"Contient les résultats d'analyse statistique et de segmentation des répondants. Reliée à la table respondent via respondent_id. Comprend :
+- Score_Pr, Score_Co, Score_Op, Score_Ad, Score_Ci : scores calculés comme la moyenne des réponses associées à chaque dimension.
+- KBICONSO : indicateur composite de consommation basé sur plusieurs variables.
+- Score_*_decile et KBICONSO_decile : classement en 10 groupes (déciles) des répondants selon chaque score.
+- Score_*_quartiles et KBICONSO_quartiles : classement en 4 groupes (quartiles).
+- Cluster_Q : numéro du cluster attribué par une méthode de segmentation (ex. k-means).
+- NCluster_Q : libellé du cluster (profil type).
+- low_rate_pc et high_rate_pc : probabilité minimale et maximale d'appartenance d’un répondant à un cluster donné."
